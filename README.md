@@ -40,4 +40,4 @@ Welcome to my professional growth repository! As a **MERN Stack Developer with 2
 
 ---
 
-*“Consistency is the key to excellence.”* **Connect with me:** [Insert Your LinkedIn Link Here]
+*“Consistency is the key to excellence.”* **Connect with me:** [https://www.linkedin.com/in/dhanalakshmi-ramamoorthy]
